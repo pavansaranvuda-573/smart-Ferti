@@ -27,3 +27,4 @@
 - Fertiliser quantities are illustrative demo calculations. Confirm actual recommendations with a qualified local agriculture officer or soil-testing service before use.
 
 No build tools, React, Node.js server, or Python server are required to publish this static version.
+
